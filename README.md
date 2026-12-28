@@ -33,6 +33,17 @@
 - 把地址后面临时加上 `?t=1` 再试，例如 `https://azlove2021.github.io/juhe-subhub/tvbox.json?t=1`；
 - 或者在设置里清一下 App 缓存再重新加载（影视仓有按地址缓存配置的习惯）。
 
+### 自建直播源（京东云，已换新项目）
+
+原来的 Guovin `iptv-api` 已经停用并删除，现在直播源由京东云上的 **`akiralereal/iptv`** 提供，地址没变：
+
+- TXT：`https://iptv.azlove2112.us.ci/txt`
+- M3U：`https://iptv.azlove2112.us.ci/interface.m3u`（旧 `/m3u` 也可）
+- EPG：`https://iptv.azlove2112.us.ci/playback.xml`
+- 管理后台：`https://iptv.azlove2112.us.ci/admin`（目前没设密码，不要公开分享）
+
+它默认聚合约 2000+ 频道，包含央视、卫视、地方台、香港、澳门、国外免费频道和部分 4K（如苏州4K、CCTV4K超高清等）。**全部模块已启用**，为了在京东云小内存上稳定运行，无头浏览器并发设成了 1；频道自动刷新约 6 小时一轮。电台、Red Bull TV、百视通等模块可能因为上游变化或需要境外网络而暂时抓取失败；台湾电视公开源目前偏少，能看的以实际列表为准。
+
 ## 二、它怎么做到「自动剔除失效链接」
 
 每次运行都是同一条流水线：
@@ -141,10 +152,10 @@ A：京东云到点会发触发请求，但 GitHub 排队不保证准点，延�
 A：可以。TVBox 设置 → 配置地址 → 填 `https://azlove2021.github.io/juhe-subhub/tvbox.json` → 确定。首次加载可能慢几秒。
 
 **Q：直播源怎么配？**
-A：如果用的是合并版 `https://tv.azlove2112.us.ci/tvbox-final.json`，里面已经带好直播源，不用再配。如果用原版 `tvbox.json`，直播需要单独填之前搭的自建直播源：
-- M3U：`https://iptv.azlove2112.us.ci/m3u`
+A：如果用的是合并版 `https://tv.azlove2112.us.ci/tvbox-final.json`，里面已经带好直播源，不用再配。如果用原版 `tvbox.json`，直播需要单独填自建直播源：
+- M3U：`https://iptv.azlove2112.us.ci/interface.m3u`
 - TXT：`https://iptv.azlove2112.us.ci/txt`
-- EPG：`https://iptv.azlove2112.us.ci/epg/epg.gz`
+- EPG：`https://iptv.azlove2112.us.ci/playback.xml`
 
 在 TVBox 里：先把「配置地址」设为上面的 `tvbox.json` 并保存；然后**不要改配置地址**，重新打开配置地址窗口，把「直播地址」单独填成直播源地址再保存即可（只改直播地址不会把点播配置冲掉）。
 
