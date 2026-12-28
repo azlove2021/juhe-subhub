@@ -13,9 +13,19 @@
 | **单仓配置（推荐先用这个）** | `https://azlove2021.github.io/juhe-subhub/tvbox.json` | 一份完整配置；TVBox / FongMi / OK影视 / 影视仓 都可填 |
 | 多仓聚合 | `https://azlove2021.github.io/juhe-subhub/merged.json` | 给支持多仓的影视仓 / TVBox，App 里可切换不同源 |
 | 多仓精选 | `https://azlove2021.github.io/juhe-subhub/merged-manual.json` | 只保留人工种子源，不受自动发现影响 |
+| **点播 + 自建直播 合并版** | `https://tv.azlove2112.us.ci/tvbox-final.json` | 本仓库的 `tvbox.json` 点播 + 自建 IPTV 直播合成，**手机/TV 只填这一个就行**；京东云每 6 小时自动刷新 |
 | 体检面板 | `https://azlove2021.github.io/juhe-subhub/` | 网页看每个源「最后什么时候测、是否可用、有几条结果」 |
 
-**手机 TVBox 填法**：打开 TVBox → 底部「设置」→「配置地址」→ 把上面的 `tvbox.json` 地址复制到「请输入配置地址」→「确定」→ 回到首页等待加载。
+> ⚠️ **这 3 个 `azlove2021.github.io` 链接不是都要填！** 它们是同一份点播内容的三种打包方式，**只选一个**：
+> - **单仓 `tvbox.json`**：所有点播源合并成一份配置，TVBox / FongMi / OK影视 / 手机 TVBox 直接填它；
+> - **多仓聚合 `merged.json` / 多仓精选 `merged-manual.json`**：给支持多仓、能在 App 里切换不同源的影视仓/TVBox 用，两者二选一；
+> - 它们不是互相叠加的关系，填多了不会更全。
+>
+> 想要「一个地址同时包含点播 + 自建直播」的，直接用上面的 **合并版** `https://tv.azlove2112.us.ci/tvbox-final.json` 即可。
+
+**手机 TVBox 填法（推荐合并版）**：打开 TVBox → 底部「设置」→「配置地址」→ 把合并版地址 `https://tv.azlove2112.us.ci/tvbox-final.json` 填到「请输入配置地址」→「确定」→ 回到首页等待加载。点播和直播都有，不用再单独填直播地址。
+
+只想用仓库原始点播配置的话：填 `tvbox.json`；然后不要改配置地址，重新打开配置地址窗口，把「请输入直播地址」改成我们的直播源再保存（详见下面 FAQ）。
 
 **影视仓 / FongMi 填法**：设置 → 配置地址 → 粘贴地址 → 确定。多仓版就填 `merged.json`。
 
@@ -131,7 +141,7 @@ A：京东云到点会发触发请求，但 GitHub 排队不保证准点，延�
 A：可以。TVBox 设置 → 配置地址 → 填 `https://azlove2021.github.io/juhe-subhub/tvbox.json` → 确定。首次加载可能慢几秒。
 
 **Q：直播源怎么配？**
-A：这个仓库是**点播**配置；直播继续用之前搭的自建直播源：
+A：如果用的是合并版 `https://tv.azlove2112.us.ci/tvbox-final.json`，里面已经带好直播源，不用再配。如果用原版 `tvbox.json`，直播需要单独填之前搭的自建直播源：
 - M3U：`https://iptv.azlove2112.us.ci/m3u`
 - TXT：`https://iptv.azlove2112.us.ci/txt`
 - EPG：`https://iptv.azlove2112.us.ci/epg/epg.gz`
