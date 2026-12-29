@@ -1,7 +1,7 @@
 {
  "http://www.饭太硬.net/tv": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -9,7 +9,7 @@
   "sites": 49,
   "lives": 5,
   "jar": "f416b8c754c5fd75b884",
-  "ms": 1696,
+  "ms": 2969,
   "play": {
    "ok": null,
    "note": "未能离机验证(抽 3 站均非可探点播接口): 📚儿童┃启蒙=非点播接口; 🐯虎牙┃直播=非点播接口; 🐟斗鱼┃直播=非点播接口"
@@ -17,7 +17,7 @@
  },
  "http://www.y456y.com": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -25,7 +25,7 @@
   "sites": 100,
   "lives": 1,
   "jar": "354761303_2_17983970",
-  "ms": 5423,
+  "ms": 5908,
   "play": {
    "ok": null,
    "note": "无可离机探测站点(全部依赖 jar, 需 App 内验)"
@@ -33,7 +33,7 @@
  },
  "http://www.饭太硬.cc/tv": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -41,7 +41,7 @@
   "sites": 49,
   "lives": 5,
   "jar": "f416b8c754c5fd75b884",
-  "ms": 1690,
+  "ms": 2591,
   "play": {
    "ok": null,
    "note": "未能离机验证(抽 3 站均非可探点播接口): 📚儿童┃启蒙=非点播接口; 🐯虎牙┃直播=非点播接口; 🐟斗鱼┃直播=非点播接口"
@@ -49,7 +49,7 @@
  },
  "http://new.王二小放牛娃.top": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -57,7 +57,7 @@
   "sites": 99,
   "lives": 2,
   "jar": "8c3038c1f362ca21a442",
-  "ms": 2839,
+  "ms": 2958,
   "play": {
    "ok": null,
    "note": "无可离机探测站点(全部依赖 jar, 需 App 内验)"
@@ -65,7 +65,7 @@
  },
  "http://肥猫.net/": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -73,7 +73,7 @@
   "sites": 43,
   "lives": 1,
   "jar": "2e31d-a1b808f2-ce56-",
-  "ms": 1683,
+  "ms": 2572,
   "play": {
    "ok": null,
    "note": "无可离机探测站点(全部依赖 jar, 需 App 内验)"
@@ -81,7 +81,7 @@
  },
  "http://xhztv.top/4k.json": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -89,26 +89,26 @@
   "sites": 53,
   "lives": 2,
   "jar": "fan.txt",
-  "ms": 2434,
+  "ms": 2845,
   "play": {
    "ok": true,
    "site": "🎥┃红牛┃资源",
-   "title": "非常律师南田南",
-   "media": "https://hn.bfvvs.com/play/e73nYvye/index.m3u8",
+   "title": "12月28日26-27赛季亚冠精英联赛阶段利雅得胜利vs迪拜祈祷",
+   "media": "https://hn.bfvvs.com/play/bqxMWjRa/index.m3u8",
    "note": "流: h264,video,aac,audio,h264,video"
   }
  },
  "https://ys.cxkjg.cn/api/provide/tvbox": {
   "last_ok": 0,
-  "last_ts": 1798504085,
-  "last_verdict": "✗ 失效(HTTP 404)",
+  "last_ts": 1798524429,
+  "last_verdict": "✗ 失效(HTTP 512)",
   "last_unreachable": false,
-  "fail_streak": 23,
+  "fail_streak": 24,
   "degraded": true,
   "sites": null,
   "lives": null,
   "jar": "-",
-  "ms": 876,
+  "ms": 959,
   "play": {
    "ok": false,
    "note": "取到播放地址但拉不动: 🎬┃创享影视=媒体ERR:RemoteDisconnected; 🎥┃创享影视=媒体ERR:RemoteDisconnected; 📺┃创享影视=媒体ERR:RemoteDisconnected"
@@ -116,7 +116,7 @@
  },
  "http://124.71.19.220/c/1": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -124,7 +124,7 @@
   "sites": 33,
   "lives": 3,
   "jar": "spider-v63.jar?j=efd",
-  "ms": 13447,
+  "ms": 4968,
   "play": {
    "ok": false,
    "note": "取到播放地址但拉不动: 🍀┃非凡┃资=媒体403"
@@ -132,7 +132,7 @@
  },
  "https://raw.liucn.cc/box/m.json": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -140,18 +140,15 @@
   "sites": 234,
   "lives": 3,
   "jar": "fty.jar",
-  "ms": 900,
+  "ms": 869,
   "play": {
-   "ok": true,
-   "site": "🥑┃量子┃资源",
-   "title": "鬼影战士",
-   "media": "https://v.lzv41.com/20261229/jerRmcBk/index.m3u8",
-   "note": "流: h264,video,aac,audio,h264,video"
+   "ok": false,
+   "note": "取到播放地址但拉不动: 🐉┃索尼┃高=媒体403; 🥗┃非凡┃资=媒体403; 🥑┃量子┃资=媒体404"
   }
  },
  "https://szyyds.cn/tv/x.json": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -159,18 +156,15 @@
   "sites": 62,
   "lives": 10,
   "jar": "x.jpg",
-  "ms": 5756,
+  "ms": 14069,
   "play": {
-   "ok": true,
-   "site": "影视 | 量子[直连]",
-   "title": "鬼影战士",
-   "media": "https://v.lzv41.com/20261229/jerRmcBk/index.m3u8",
-   "note": "流: h264,video,aac,audio,h264,video"
+   "ok": false,
+   "note": "取到播放地址但拉不动: 影视 | 电=媒体403; 影视 | 天=媒体ERR:RemoteDisconnected; 影视 | 量=媒体404"
   }
  },
  "http://xhztv.top/xhz": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -178,7 +172,7 @@
   "sites": 123,
   "lives": 1,
   "jar": "spider.jar",
-  "ms": 30669,
+  "ms": 16919,
   "play": {
    "ok": null,
    "note": "未能离机验证(抽 6 站均非可探点播接口): 咕噜1080=接口ERR:UnicodeEncodeError; 九合一版.p=接口ERR:UnicodeEncodeError; 各种豆采集=接口ERR:UnicodeEncodeError"
@@ -186,7 +180,7 @@
  },
  "http://xhztv.top/dc": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -194,7 +188,7 @@
   "sites": null,
   "lives": null,
   "jar": "-",
-  "ms": 264,
+  "ms": 326,
   "play": {
    "ok": null,
    "note": "无可离机探测站点(全部依赖 jar, 需 App 内验)"
@@ -202,7 +196,7 @@
  },
  "http://xmbjm.fh4u.org/dc.txt": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -210,7 +204,7 @@
   "sites": null,
   "lives": null,
   "jar": "-",
-  "ms": 228,
+  "ms": 469,
   "play": {
    "ok": null,
    "note": "无可离机探测站点(全部依赖 jar, 需 App 内验)"
@@ -218,7 +212,7 @@
  },
  "http://ztha.top/TVBox/GYCK.json": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -226,7 +220,7 @@
   "sites": null,
   "lives": null,
   "jar": "-",
-  "ms": 1460,
+  "ms": 1569,
   "play": {
    "ok": null,
    "note": "无可离机探测站点(全部依赖 jar, 需 App 内验)"
@@ -234,7 +228,7 @@
  },
  "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -242,18 +236,18 @@
   "sites": 151,
   "lives": 1,
   "jar": "HeChengChaXiu.jar",
-  "ms": 683,
+  "ms": 905,
   "play": {
    "ok": true,
-   "site": "❤量子资源2",
-   "title": "鬼影战士",
-   "media": "https://v.lzv41.com/20261229/jerRmcBk/index.m3u8",
+   "site": "❤红牛资源",
+   "title": "12月28日26-27赛季亚冠精英联赛阶段利雅得胜利vs迪拜祈祷",
+   "media": "https://hn.bfvvs.com/play/bqxMWjRa/index.m3u8",
    "note": "流: h264,video,aac,audio,h264,video"
   }
  },
  "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -261,18 +255,18 @@
   "sites": 33,
   "lives": 0,
   "jar": "custom_spider.jar",
-  "ms": 757,
+  "ms": 1214,
   "play": {
    "ok": true,
-   "site": "量子",
-   "title": "鬼影战士",
-   "media": "https://v.lzv41.com/20261229/jerRmcBk/index.m3u8",
+   "site": "暴風",
+   "title": "家庭关系证明书",
+   "media": "https://v.fengbao14.com/video/jiatingguanxizhengmingshu/259a0739accb/index.m3u8",
    "note": "流: h264,video,aac,audio,h264,video"
   }
  },
  "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -280,7 +274,7 @@
   "sites": 298,
   "lives": 2,
   "jar": "pg.jar",
-  "ms": 519,
+  "ms": 760,
   "play": {
    "ok": null,
    "note": "无可离机探测站点(全部依赖 jar, 需 App 内验)"
@@ -288,7 +282,7 @@
  },
  "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -296,7 +290,7 @@
   "sites": 49,
   "lives": 2,
   "jar": "XYQ.jar",
-  "ms": 328,
+  "ms": 417,
   "play": {
    "ok": null,
    "note": "未能离机验证(抽 7 站均非可探点播接口): 奇珍异兽[j=非点播接口; 优酷[js]=非点播接口; 腾云驾雾[j=非点播接口"
@@ -304,7 +298,7 @@
  },
  "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -312,7 +306,7 @@
   "sites": 64,
   "lives": 1,
   "jar": "candymuj.jar",
-  "ms": 991,
+  "ms": 905,
   "play": {
    "ok": null,
    "note": "未能离机验证(抽 12 站均非可探点播接口): 💥短剧网=非点播接口; 💥爱看=非点播接口; 💥厂长=非点播接口"
@@ -320,7 +314,7 @@
  },
  "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -328,7 +322,7 @@
   "sites": 101,
   "lives": 5,
   "jar": "Yoursmile.jar",
-  "ms": 1453,
+  "ms": 2030,
   "play": {
    "ok": null,
    "note": "未能离机验证(抽 1 站均非可探点播接口): 📚酷我听书=非点播接口"
@@ -336,7 +330,7 @@
  },
  "https://clun.top/box.json": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -344,18 +338,18 @@
   "sites": 110,
   "lives": 17,
   "jar": "pg.jar",
-  "ms": 1310,
+  "ms": 1492,
   "play": {
    "ok": true,
    "site": "360 | 采集",
-   "title": "温特沃斯：中途之家",
-   "media": "https://vod1.maowushi.com/20261214/hTtzE5mr/index.m3u8",
+   "title": "渡君成凰",
+   "media": "https://vod1.maowushi.com/20261228/fmB3K6O1/index.m3u8",
    "note": "流: h264,video,aac,audio,h264,video"
   }
  },
  "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json": {
   "last_ok": 1,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✓ 有效",
   "last_unreachable": false,
   "fail_streak": 0,
@@ -363,7 +357,7 @@
   "sites": 48,
   "lives": 3,
   "jar": "custom_spider.jar",
-  "ms": 696,
+  "ms": 992,
   "play": {
    "ok": null,
    "note": "未能离机验证(抽 9 站均非可探点播接口): 🍊柚子资源=非点播接口; 奇珍异兽[j=非点播接口; 优酷[js]=非点播接口"
@@ -371,7 +365,7 @@
  },
  "http://pandown.pro/tvbox/tvbox.json": {
   "last_ok": null,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "⚠ 本机不可达(URLError)",
   "last_unreachable": true,
   "fail_streak": 0,
@@ -379,39 +373,39 @@
  },
  "http://tv.nxog.top/m/": {
   "last_ok": 0,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✗ 失效(HTTP 403)",
+  "last_unreachable": false,
+  "fail_streak": 79,
+  "degraded": true,
+  "sites": null,
+  "lives": null,
+  "jar": "-",
+  "ms": 531
+ },
+ "http://www.lyyytv.cn/yt/yt.json": {
+  "last_ok": 0,
+  "last_ts": 1798524429,
+  "last_verdict": "✗ 失效(HTTP 404)",
+  "last_unreachable": false,
+  "fail_streak": 90,
+  "degraded": true,
+  "sites": null,
+  "lives": null,
+  "jar": "-",
+  "ms": 1516
+ },
+ "https://www.wya6.cn/tv/yc.json": {
+  "last_ok": 0,
+  "last_ts": 1798524429,
+  "last_verdict": "✗ 失效(HTTP 456)",
   "last_unreachable": false,
   "fail_streak": 78,
   "degraded": true,
   "sites": null,
   "lives": null,
   "jar": "-",
-  "ms": 668
- },
- "http://www.lyyytv.cn/yt/yt.json": {
-  "last_ok": 0,
-  "last_ts": 1798504085,
-  "last_verdict": "✗ 失效(HTTP 404)",
-  "last_unreachable": false,
-  "fail_streak": 89,
-  "degraded": true,
-  "sites": null,
-  "lives": null,
-  "jar": "-",
-  "ms": 494
- },
- "https://www.wya6.cn/tv/yc.json": {
-  "last_ok": 0,
-  "last_ts": 1798504085,
-  "last_verdict": "✗ 失效(HTTP 456)",
-  "last_unreachable": false,
-  "fail_streak": 77,
-  "degraded": true,
-  "sites": null,
-  "lives": null,
-  "jar": "-",
-  "ms": 540,
+  "ms": 1270,
   "play": {
    "ok": null,
    "note": "未能离机验证(抽 1 站均非可探点播接口): 此版作废，去=非点播接口"
@@ -419,14 +413,14 @@
  },
  "https://xkykmovie.com/api/maccms": {
   "last_ok": 0,
-  "last_ts": 1798504085,
+  "last_ts": 1798524429,
   "last_verdict": "✗ 空配置",
   "last_unreachable": false,
-  "fail_streak": 39,
+  "fail_streak": 40,
   "degraded": true,
   "sites": 0,
   "lives": 0,
   "jar": "-",
-  "ms": 1067
+  "ms": 1060
  }
 }
