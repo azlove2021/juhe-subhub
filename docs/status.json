@@ -1,7 +1,7 @@
 {
- "generated_at": 1798632507,
- "generated_at_str": "2026-12-30 12:08:27",
- "elapsed_sec": 149.4,
+ "generated_at": 1798654059,
+ "generated_at_str": "2026-12-30 18:07:39",
+ "elapsed_sec": 127.4,
  "deep": true,
  "stats": {
   "total": 27,
@@ -13,7 +13,7 @@
   "merged_manual": 19,
   "sites": 222,
   "lives": 64,
-  "playable": 6
+  "playable": 3
  },
  "tvbox_stats": {
   "master": "饭太硬备用 #2",
@@ -23,7 +23,7 @@
   "parses": 163,
   "dropped_csp": 983,
   "dup_keys": 178,
-  "skipped_sources": 6,
+  "skipped_sources": 5,
   "master_tried": [
    "饭太硬备用"
   ]
@@ -40,7 +40,7 @@
    "enabled": true,
    "user_ok": true,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -48,7 +48,7 @@
    "sites": 49,
    "lives": 5,
    "jar": "b22af1a404e07b798fa4",
-   "ms": 7861,
+   "ms": 3584,
    "play": {
     "ok": null,
     "note": "未能离机验证(抽 3 站均非可探点播接口): 📚儿童┃启蒙=非点播接口; 🐯虎牙┃直播=非点播接口; 🐟斗鱼┃直播=非点播接口"
@@ -98,7 +98,7 @@
    "enabled": true,
    "user_ok": true,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -106,7 +106,7 @@
    "sites": 49,
    "lives": 5,
    "jar": "b22af1a404e07b798fa4",
-   "ms": 5725,
+   "ms": 3345,
    "play": {
     "ok": null,
     "note": "未能离机验证(抽 3 站均非可探点播接口): 📚儿童┃启蒙=非点播接口; 🐯虎牙┃直播=非点播接口; 🐟斗鱼┃直播=非点播接口"
@@ -156,7 +156,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -164,13 +164,12 @@
    "sites": 100,
    "lives": 1,
    "jar": "354761303_2_17983970",
-   "ms": 6822,
+   "ms": 4878,
    "play": {
     "ok": null,
     "note": "无可离机探测站点(全部依赖 jar, 需 App 内验)"
    },
    "spark": [
-    1,
     1,
     1,
     1,
@@ -199,6 +198,7 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "uptime": 97
@@ -214,15 +214,15 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
    "degraded": false,
    "sites": 99,
    "lives": 2,
-   "jar": "8c3038c1f362ca21a442",
-   "ms": 3251,
+   "jar": "6a22c7422ce04211a44f",
+   "ms": 2355,
    "play": {
     "ok": null,
     "note": "无可离机探测站点(全部依赖 jar, 需 App 内验)"
@@ -272,7 +272,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -280,7 +280,7 @@
    "sites": 43,
    "lives": 1,
    "jar": "2e31d-a1b808f2-ce56-",
-   "ms": 1645,
+   "ms": 1426,
    "play": {
     "ok": null,
     "note": "无可离机探测站点(全部依赖 jar, 需 App 内验)"
@@ -329,7 +329,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -337,12 +337,12 @@
    "sites": 53,
    "lives": 2,
    "jar": "fan.txt",
-   "ms": 3036,
+   "ms": 1870,
    "play": {
     "ok": true,
     "site": "🎥┃红牛┃资源",
-    "title": "雪中悍刀行",
-    "media": "https://hn.bfvvs.com/play/dJ678old/index.m3u8",
+    "title": "物理化学：新一代第一季",
+    "media": "https://hn.bfvvs.com/play/egJQXlYd/index.m3u8",
     "note": "流: h264,video,aac,audio,h264,video"
    },
    "spark": [
@@ -390,7 +390,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -398,7 +398,7 @@
    "sites": 33,
    "lives": 3,
    "jar": "spider-v63.jar?j=efd",
-   "ms": 6901,
+   "ms": 4379,
    "play": {
     "ok": false,
     "note": "取到播放地址但拉不动: 🍀┃非凡┃资=媒体403"
@@ -447,7 +447,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -455,13 +455,10 @@
    "sites": 234,
    "lives": 3,
    "jar": "fty.jar",
-   "ms": 1080,
+   "ms": 963,
    "play": {
-    "ok": true,
-    "site": "🥑┃量子┃资源",
-    "title": "扭曲仙境第二季",
-    "media": "https://v.lzv40.com/20261223/S23QqBAu/index.m3u8",
-    "note": "流: h264,video,aac,audio,h264,video"
+    "ok": false,
+    "note": "取到播放地址但拉不动: 🐉┃索尼┃高=媒体403; 🥗┃非凡┃资=媒体403; 🥑┃量子┃资=媒体404"
    },
    "spark": [
     1,
@@ -508,7 +505,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -516,13 +513,10 @@
    "sites": 62,
    "lives": 10,
    "jar": "x.jpg",
-   "ms": 13009,
+   "ms": 23934,
    "play": {
-    "ok": true,
-    "site": "影视 | 量子[直连]",
-    "title": "扭曲仙境第二季",
-    "media": "https://v.lzv40.com/20261223/S23QqBAu/index.m3u8",
-    "note": "流: h264,video,aac,audio,h264,video"
+    "ok": false,
+    "note": "取到播放地址但拉不动: 影视 | 电=媒体403; 影视 | 天=媒体ERR:RemoteDisconnected; 影视 | 量=媒体404"
    },
    "spark": [
     1,
@@ -569,7 +563,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -577,7 +571,7 @@
    "sites": 123,
    "lives": 1,
    "jar": "spider.jar",
-   "ms": 26768,
+   "ms": 5867,
    "play": {
     "ok": null,
     "note": "未能离机验证(抽 6 站均非可探点播接口): 咕噜1080=接口ERR:UnicodeEncodeError; 九合一版.p=接口ERR:UnicodeEncodeError; 各种豆采集=接口ERR:UnicodeEncodeError"
@@ -627,7 +621,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -635,7 +629,7 @@
    "sites": null,
    "lives": null,
    "jar": "-",
-   "ms": 87,
+   "ms": 71,
    "play": {
     "ok": null,
     "note": "无可离机探测站点(全部依赖 jar, 需 App 内验)"
@@ -685,7 +679,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -693,7 +687,7 @@
    "sites": null,
    "lives": null,
    "jar": "-",
-   "ms": 341,
+   "ms": 493,
    "play": {
     "ok": null,
     "note": "无可离机探测站点(全部依赖 jar, 需 App 内验)"
@@ -743,7 +737,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -751,7 +745,7 @@
    "sites": null,
    "lives": null,
    "jar": "-",
-   "ms": 1391,
+   "ms": 1452,
    "play": {
     "ok": null,
     "note": "无可离机探测站点(全部依赖 jar, 需 App 内验)"
@@ -801,7 +795,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -809,12 +803,12 @@
    "sites": 151,
    "lives": 1,
    "jar": "HeChengChaXiu.jar",
-   "ms": 775,
+   "ms": 900,
    "play": {
     "ok": true,
-    "site": "❤量子资源2",
-    "title": "扭曲仙境第二季",
-    "media": "https://v.lzv40.com/20261223/S23QqBAu/index.m3u8",
+    "site": "❤红牛资源",
+    "title": "物理化学：新一代第一季",
+    "media": "https://hn.bfvvs.com/play/egJQXlYd/index.m3u8",
     "note": "流: h264,video,aac,audio,h264,video"
    },
    "spark": [
@@ -862,7 +856,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -870,13 +864,10 @@
    "sites": 33,
    "lives": 0,
    "jar": "custom_spider.jar",
-   "ms": 875,
+   "ms": 1407,
    "play": {
-    "ok": true,
-    "site": "暴風",
-    "title": "心机",
-    "media": "https://v.fengbao14.com/video/xinji/ba9978a01b2f/index.m3u8",
-    "note": "流: h264,video,aac,audio,h264,video"
+    "ok": false,
+    "note": "取到播放地址但拉不动: 暴風=媒体404; 索尼 =媒体403; 量子=媒体404"
    },
    "spark": [
     1,
@@ -923,7 +914,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -931,7 +922,7 @@
    "sites": 298,
    "lives": 2,
    "jar": "pg.jar",
-   "ms": 535,
+   "ms": 590,
    "play": {
     "ok": null,
     "note": "无可离机探测站点(全部依赖 jar, 需 App 内验)"
@@ -981,7 +972,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -989,7 +980,7 @@
    "sites": 49,
    "lives": 2,
    "jar": "XYQ.jar",
-   "ms": 385,
+   "ms": 410,
    "play": {
     "ok": null,
     "note": "未能离机验证(抽 7 站均非可探点播接口): 奇珍异兽[j=非点播接口; 优酷[js]=非点播接口; 腾云驾雾[j=非点播接口"
@@ -1039,7 +1030,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -1047,7 +1038,7 @@
    "sites": 64,
    "lives": 1,
    "jar": "candymuj.jar",
-   "ms": 1034,
+   "ms": 1406,
    "play": {
     "ok": null,
     "note": "未能离机验证(抽 12 站均非可探点播接口): 💥短剧网=非点播接口; 💥爱看=非点播接口; 💥厂长=非点播接口"
@@ -1097,7 +1088,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -1105,7 +1096,7 @@
    "sites": 101,
    "lives": 5,
    "jar": "Yoursmile.jar",
-   "ms": 1469,
+   "ms": 1924,
    "play": {
     "ok": null,
     "note": "未能离机验证(抽 1 站均非可探点播接口): 📚酷我听书=非点播接口"
@@ -1155,7 +1146,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -1163,12 +1154,12 @@
    "sites": 110,
    "lives": 17,
    "jar": "pg.jar",
-   "ms": 1075,
+   "ms": 2071,
    "play": {
     "ok": true,
-    "site": "ikun | 采集",
-    "title": "唐人街狂花",
-    "media": "https://bfikuncdn.com/20261230/EzIr3owS/index.m3u8",
+    "site": "360 | 采集",
+    "title": "侦探已死第二季",
+    "media": "https://vod1.maowushi.com/20261007/k1gPiSYg/index.m3u8",
     "note": "流: h264,video,aac,audio,h264,video"
    },
    "spark": [
@@ -1216,7 +1207,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 1,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✓ 有效",
    "last_unreachable": false,
    "fail_streak": 0,
@@ -1224,7 +1215,7 @@
    "sites": 48,
    "lives": 3,
    "jar": "custom_spider.jar",
-   "ms": 450,
+   "ms": 1148,
    "play": {
     "ok": null,
     "note": "未能离机验证(抽 9 站均非可探点播接口): 🍊柚子资源=非点播接口; 奇珍异兽[j=非点播接口; 优酷[js]=非点播接口"
@@ -1274,15 +1265,15 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 0,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✗ 失效(HTTP 512)",
    "last_unreachable": false,
-   "fail_streak": 30,
+   "fail_streak": 31,
    "degraded": true,
    "sites": null,
    "lives": null,
    "jar": "-",
-   "ms": 370,
+   "ms": 880,
    "play": {
     "ok": false,
     "note": "取到播放地址但拉不动: 🎬┃创享影视=媒体ERR:RemoteDisconnected; 🎥┃创享影视=媒体ERR:RemoteDisconnected; 📺┃创享影视=媒体ERR:RemoteDisconnected"
@@ -1331,7 +1322,7 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": null,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "⚠ 本机不可达(URLError)",
    "last_unreachable": true,
    "fail_streak": 0,
@@ -1350,15 +1341,15 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 0,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✗ 失效(HTTP 403)",
    "last_unreachable": false,
-   "fail_streak": 84,
+   "fail_streak": 85,
    "degraded": true,
    "sites": null,
    "lives": null,
    "jar": "-",
-   "ms": 539,
+   "ms": 460,
    "spark": [
     0,
     0,
@@ -1403,15 +1394,15 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 0,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✗ 失效(HTTP 404)",
    "last_unreachable": false,
-   "fail_streak": 96,
+   "fail_streak": 97,
    "degraded": true,
    "sites": null,
    "lives": null,
    "jar": "-",
-   "ms": 636,
+   "ms": 821,
    "spark": [
     0,
     0,
@@ -1457,15 +1448,15 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 0,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✗ 失效(HTTP 456)",
    "last_unreachable": false,
-   "fail_streak": 84,
+   "fail_streak": 85,
    "degraded": true,
    "sites": null,
    "lives": null,
    "jar": "-",
-   "ms": 3014,
+   "ms": 1559,
    "play": {
     "ok": null,
     "note": "未能离机验证(抽 1 站均非可探点播接口): 此版作废，去=非点播接口"
@@ -1515,15 +1506,15 @@
    "enabled": true,
    "user_ok": false,
    "last_ok": 0,
-   "last_ts": 1798632456,
+   "last_ts": 1798654023,
    "last_verdict": "✗ 空配置",
    "last_unreachable": false,
-   "fail_streak": 46,
+   "fail_streak": 47,
    "degraded": true,
    "sites": 0,
    "lives": 0,
    "jar": "-",
-   "ms": 1210,
+   "ms": 117,
    "spark": [
     0,
     0,
@@ -1560,12 +1551,6 @@
   }
  ],
  "history": [
-  {
-   "ts": 1797142922,
-   "ok": 21,
-   "total": 27,
-   "unreachable": 1
-  },
   {
    "ts": 1797229147,
    "ok": 21,
@@ -1736,6 +1721,12 @@
   },
   {
    "ts": 1798632482,
+   "ok": 21,
+   "total": 27,
+   "unreachable": 1
+  },
+  {
+   "ts": 1798654036,
    "ok": 21,
    "total": 27,
    "unreachable": 1
